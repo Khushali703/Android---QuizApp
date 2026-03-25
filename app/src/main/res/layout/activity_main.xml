@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/screen_color"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Loading..."
+        android:textSize="22sp" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="QuizMaster"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="#2C3E50"
+        android:layout_marginBottom="30dp"/>
+
+   <LinearLayout
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:padding="40dp"
+       android:layout_margin="20dp"
+       android:orientation="vertical"
+       android:gravity="center"
+       android:background="@color/white"
+ >
+       <TextView
+           android:id="@+id/tvLogin"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:layout_marginLeft="10dp"
+           android:text="Create Your Quiz Profile"
+           android:textSize="25sp"
+           android:textColor="@color/black"
+           android:layout_marginBottom="24dp"/>
+
+       <EditText
+           android:id="@+id/name"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:hint="Full Name"
+           android:padding="12dp"
+
+           android:layout_marginBottom="16dp"/>
+
+       <EditText
+           android:id="@+id/email"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:hint="Email Address"
+           android:inputType="textEmailAddress"
+           android:padding="12dp"
+           android:layout_marginBottom="24dp"/>
+       <EditText
+           android:id="@+id/pass"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:hint="Password"
+           android:inputType="numberPassword"
+           android:padding="12dp"
+           android:layout_marginBottom="24dp"/>
+
+       <Button
+           android:id="@+id/btnRegister"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:text="Register"
+           android:textSize="16sp"
+           android:backgroundTint="@color/button_color"
+           android:textColor="#FFFFFF"/>
+
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="match_parent"
+           android:orientation="horizontal"
+           android:layout_marginTop="7dp">
+
+       <TextView
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:text="Do you have a registration ?"
+           android:textSize="15sp"
+           android:textColor="@color/black"
+           android:layout_marginBottom="24dp"/>
+
+           <TextView
+               android:id="@+id/Anlogin"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:text="Please Login"
+               android:textSize="15sp"
+               android:textColor="#2596be"/>
+       </LinearLayout>
+   </LinearLayout>
+
+
+</LinearLayout>
